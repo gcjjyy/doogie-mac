@@ -6,19 +6,19 @@
 
 DOS와 Windows 95·98 게임을 DOSBox-X와 86Box로 실행합니다. 데스크톱 앱과 CLI가 같은 게임 목록과 설정을 사용하므로, 기존 CLI 사용자는 앱을 열어 설치한 게임을 바로 선택할 수 있습니다.
 
-**[v1.2.1 다운로드](https://github.com/gcjjyy/doogie-mac/releases/tag/v1.2.1)** · [데스크톱 앱 설치](#desktop) · [CLI 설치](#cli)
+**[v1.3.0 다운로드](https://github.com/gcjjyy/doogie-mac/releases/tag/v1.3.0)** · [데스크톱 앱 설치](#desktop) · [CLI 설치](#cli)
 
-![macOS용 v1.2.0 첫 화면에서 게임 23개를 16×16 아이콘으로 보여 주는 기본 목록](docs/screenshots/library-default.png)
+![macOS용 v1.3.0 첫 화면에서 게임 23개를 16×16 아이콘으로 보여 주는 기본 목록](docs/screenshots/library-default.png)
 
 <a id="desktop"></a>
 ## 데스크톱 앱 설치
 
-| 운영체제 | 프로세서 | v1.2.1 다운로드 |
+| 운영체제 | 프로세서 | v1.3.0 다운로드 |
 |---|---|---|
-| macOS | Apple Silicon (M 시리즈) | [ZIP](https://github.com/gcjjyy/doogie-mac/releases/download/v1.2.1/doogie-desktop-macos-arm64.zip) |
-| macOS | Intel | [ZIP](https://github.com/gcjjyy/doogie-mac/releases/download/v1.2.1/doogie-desktop-macos-x64.zip) |
-| Linux | x64 (amd64) | [DEB](https://github.com/gcjjyy/doogie-mac/releases/download/v1.2.1/doogie-desktop-linux-x64.deb) · [tar.gz](https://github.com/gcjjyy/doogie-mac/releases/download/v1.2.1/doogie-desktop-linux-x64.tar.gz) |
-| Linux | ARM64 (aarch64) | [DEB](https://github.com/gcjjyy/doogie-mac/releases/download/v1.2.1/doogie-desktop-linux-arm64.deb) · [tar.gz](https://github.com/gcjjyy/doogie-mac/releases/download/v1.2.1/doogie-desktop-linux-arm64.tar.gz) |
+| macOS | Apple Silicon (M 시리즈) | [ZIP](https://github.com/gcjjyy/doogie-mac/releases/download/v1.3.0/doogie-desktop-macos-arm64.zip) |
+| macOS | Intel | [ZIP](https://github.com/gcjjyy/doogie-mac/releases/download/v1.3.0/doogie-desktop-macos-x64.zip) |
+| Linux | x64 (amd64) | [DEB](https://github.com/gcjjyy/doogie-mac/releases/download/v1.3.0/doogie-desktop-linux-x64.deb) · [tar.gz](https://github.com/gcjjyy/doogie-mac/releases/download/v1.3.0/doogie-desktop-linux-x64.tar.gz) |
+| Linux | ARM64 (aarch64) | [DEB](https://github.com/gcjjyy/doogie-mac/releases/download/v1.3.0/doogie-desktop-linux-arm64.deb) · [tar.gz](https://github.com/gcjjyy/doogie-mac/releases/download/v1.3.0/doogie-desktop-linux-arm64.tar.gz) |
 
 **macOS**에서 ZIP을 풀고 `Doogie Launcher.app`을 응용 프로그램 폴더로 옮깁니다.
 
@@ -54,7 +54,15 @@ tar.gz를 사용하려면 GTK 3, WebKitGTK 4.1, glibc 2.36 이상, xdg-utils, ta
 |---|---|
 | [![템페스트가 선택된 썸네일 보기](docs/screenshots/thumbs.png)](docs/screenshots/thumbs.png) | [![템페스트의 PCem, 도스박스, 에디터 실행 메뉴](docs/screenshots/launch.png)](docs/screenshots/launch.png) |
 
-위 화면은 macOS용 v1.2.0 앱에서 촬영했습니다. 화면에 보이는 게임과 Windows 디스크 이미지는 배포 파일에 포함되지 않습니다.
+위 화면은 macOS용 v1.3.0 앱에서 촬영했습니다. 화면에 보이는 게임과 Windows 디스크 이미지는 배포 파일에 포함되지 않습니다.
+
+### 기존 게임 찾기와 관리
+
+- **F7**에서 게임 폴더들이 들어 있는 상위 경로를 추가하고 **다시 탐색**을 누르세요. 예를 들어 `/Volumes/Games/Demo/Game`에 게임이 있다면 `/Volumes/Games`를 선택합니다. 경로를 여러 개 등록하면 게임 추가 창에서 저장 위치를 고를 수 있습니다.
+- **Ctrl+F5**로 폴더와 목록을 대조합니다. 같은 폴더명이 여러 경로에 있으면 중복 항목을 알려줍니다. **F9**는 선택한 게임만 갱신합니다.
+- **Shift**로 범위를, **⌘ 또는 Ctrl**로 여러 게임을 선택하세요. 우클릭하면 즐겨찾기 분류, 이동, 압축과 복원, CD 연결 설정을 사용할 수 있습니다. 특화설정에서 변경한 항목만 여러 게임에 적용할 수도 있습니다.
+- **보관용 압축**은 게임 파일을 `Store.7z`로 저장하고 다음 실행 때 복원합니다. **Delete**는 게임 폴더를 등록 경로의 숨은 폴더 `.DoogieTrash`로 옮깁니다. 복구하려면 원래 위치로 옮기고 폴더명 끝의 UUID를 제거한 뒤 다시 탐색하세요.
+- 다운로드를 취소한 뒤 같은 주소를 입력하면 서버가 이어받기를 지원하고 파일의 동일성을 확인할 수 있을 때 중단한 부분부터 받습니다.
 
 ### 설정과 세이브
 
@@ -82,10 +90,14 @@ doogie
 
 | 운영체제 | ARM64 | x64 |
 |---|---|---|
-| macOS | [Apple Silicon](https://github.com/gcjjyy/doogie-mac/releases/download/v1.2.1/doogie-cli-macos-arm64.tar.gz) | [Intel](https://github.com/gcjjyy/doogie-mac/releases/download/v1.2.1/doogie-cli-macos-x64.tar.gz) |
-| Linux | [ARM64](https://github.com/gcjjyy/doogie-mac/releases/download/v1.2.1/doogie-cli-linux-arm64.tar.gz) | [x64](https://github.com/gcjjyy/doogie-mac/releases/download/v1.2.1/doogie-cli-linux-x64.tar.gz) |
+| macOS | [Apple Silicon](https://github.com/gcjjyy/doogie-mac/releases/download/v1.3.0/doogie-cli-macos-arm64.tar.gz) | [Intel](https://github.com/gcjjyy/doogie-mac/releases/download/v1.3.0/doogie-cli-macos-x64.tar.gz) |
+| Linux | [ARM64](https://github.com/gcjjyy/doogie-mac/releases/download/v1.3.0/doogie-cli-linux-arm64.tar.gz) | [x64](https://github.com/gcjjyy/doogie-mac/releases/download/v1.3.0/doogie-cli-linux-x64.tar.gz) |
 
-압축을 풀고 해당 실행 파일을 실행하세요. 첫 실행에서 설치를 선택하거나 실행 파일 이름 뒤에 `--setup`을 붙이면 됩니다. Linux에서는 tar, xz, CA 인증서가 필요합니다. 모든 배포 파일의 해시는 [SHA256SUMS](https://github.com/gcjjyy/doogie-mac/releases/download/v1.2.1/SHA256SUMS)에서 확인할 수 있습니다.
+압축을 풀고 해당 실행 파일을 실행하세요. 첫 실행에서 설치를 선택하거나 실행 파일 이름 뒤에 `--setup`을 붙이면 됩니다. Linux에서는 tar, xz, CA 인증서가 필요합니다. 모든 배포 파일의 해시는 [SHA256SUMS](https://github.com/gcjjyy/doogie-mac/releases/download/v1.3.0/SHA256SUMS)에서 확인할 수 있습니다.
+
+### 바로 실행
+
+`doogie "/Run:Demo" /Select:1.2`는 폴더명이 Demo인 게임의 첫 번째 메뉴에서 두 번째 항목을 실행합니다. `doogie /Runrandom`은 무작위로 게임을 선택합니다.
 
 ## 게임 호환성
 
@@ -94,6 +106,7 @@ doogie
 | 유형 | 지원 | 비고 |
 |------|------|------|
 | DOS 게임 | ✅ | DOSBox-X |
+| Windows 3.1 한글·영문 | 메뉴와 명령 생성 확인 | 별도 W31KR 또는 W31EN 환경 필요. 실제 부팅 미검증 |
 | Windows 95·98 DOSBox판 | ✅ | DOSBox-X와 해당 언어의 Windows 이미지 |
 | Windows 95·98 86Box판 | 게임별 확인 | 86Box용 한글·영문·일문 부팅 이미지 |
 | Windows 95·98 PCem판 | 게임별 확인 | 86Box용 Windows에 기존 게임 디스크를 연결 |
