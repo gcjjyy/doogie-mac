@@ -2,11 +2,11 @@
 
 > [!IMPORTANT]
 > **이 프로젝트는 오리지널 두기런처 및 원작자와 아무런 관계가 없는 독립적인 비공식 프로젝트입니다.**
-> macOS와 Linux용 데스크톱 앱과 CLI를 제공합니다. Windows용 원본은 [두기런처 공식 배포 글](https://nemo838.tistory.com/6567)에서 확인하세요.
+> macOS와 Linux용 데스크톱 앱을 제공합니다. Windows용 원본은 [두기런처 공식 배포 글](https://nemo838.tistory.com/6567)에서 확인하세요.
 
-DOS와 Windows 3.1·95·98 게임을 DOSBox-X와 86Box로 실행합니다. 데스크톱 앱과 CLI가 같은 게임 목록과 설정을 사용하므로, 기존 CLI 사용자는 앱을 열어 설치한 게임을 바로 선택할 수 있습니다.
+DOS와 Windows 3.1·95·98 게임을 DOSBox-X와 86Box로 실행합니다. 기존 게임 목록과 설정은 그대로 사용할 수 있습니다.
 
-**[v1.4.0 다운로드](https://github.com/gcjjyy/doogie-mac/releases/tag/v1.4.0)** · [데스크톱 앱 설치](#desktop) · [CLI 설치](#cli)
+**[v1.4.0 다운로드](https://github.com/gcjjyy/doogie-mac/releases/tag/v1.4.0)** · [데스크톱 앱 설치](#desktop)
 
 ![macOS용 v1.4.0 첫 화면에서 게임 23개를 16×16 아이콘으로 보여 주는 기본 목록](docs/screenshots/library-default.png)
 
@@ -20,11 +20,25 @@ DOS와 Windows 3.1·95·98 게임을 DOSBox-X와 86Box로 실행합니다. 데�
 | Linux | x64 (amd64) | [DEB](https://github.com/gcjjyy/doogie-mac/releases/download/v1.4.0/doogie-desktop-linux-x64.deb) · [tar.gz](https://github.com/gcjjyy/doogie-mac/releases/download/v1.4.0/doogie-desktop-linux-x64.tar.gz) |
 | Linux | ARM64 (aarch64) | [DEB](https://github.com/gcjjyy/doogie-mac/releases/download/v1.4.0/doogie-desktop-linux-arm64.deb) · [tar.gz](https://github.com/gcjjyy/doogie-mac/releases/download/v1.4.0/doogie-desktop-linux-arm64.tar.gz) |
 
-**macOS**에서 ZIP을 풀고 `Doogie Launcher.app`을 응용 프로그램 폴더로 옮깁니다.
+[SHA256SUMS](https://github.com/gcjjyy/doogie-mac/releases/download/v1.4.0/SHA256SUMS)로 다운로드한 파일을 확인할 수 있습니다.
+
+### macOS
+
+Homebrew로 설치하면 Mac의 프로세서에 맞는 앱을 받습니다.
+
+```sh
+brew install --cask gcjjyy/doogie/doogie-mac
+```
+
+Homebrew가 신뢰 확인을 요청하면 `brew trust --cask gcjjyy/doogie/doogie-mac`을 실행한 뒤 설치 명령을 다시 실행하세요.
+
+직접 설치하려면 ZIP을 풀고 `Doogie Launcher.app`을 응용 프로그램 폴더로 옮깁니다.
 
 이 빌드는 Apple Developer ID 서명과 공증을 받지 않아 macOS에서 실행이 차단될 수 있습니다.
 
-**Linux**에서는 DEB를 apt로 설치하면 시스템 의존성도 함께 설치됩니다. Debian 12 기반 환경에서 빌드했습니다. 한글이 표시되지 않으면 한글 글꼴을 설치하세요.
+### Linux
+
+Linux에서는 DEB를 apt로 설치하면 시스템 의존성도 함께 설치됩니다. Debian 12 기반 환경에서 빌드했습니다. 한글이 표시되지 않으면 한글 글꼴을 설치하세요.
 
 DEB 파일을 내려받은 폴더에서 다음 명령을 실행합니다. 설치 후 앱 메뉴에서 두기의 고전게임 런처를 열 수 있습니다.
 
@@ -36,11 +50,11 @@ sudo apt install ./doogie-desktop-linux-x64.deb
 sudo apt install ./doogie-desktop-linux-arm64.deb
 ```
 
-tar.gz를 사용하려면 GTK 3, WebKitGTK 4.1, glibc 2.36 이상, xdg-utils, tar, xz, CA 인증서을 준비하세요. 압축을 푼 폴더에서 `./doogie-launcher`를 실행하고 `doogie-engine`을 같은 폴더에 두세요.
+tar.gz를 사용하려면 GTK 3, WebKitGTK 4.1, glibc 2.36 이상, xdg-utils, tar, xz, CA 인증서를 준비하세요. 압축을 푼 폴더에서 `./doogie-launcher`를 실행하고 `doogie-engine`을 같은 폴더에 두세요.
 
 ### 처음 실행할 때
 
-**실행 환경 설치** 창에서 **설치**를 누르면 7-Zip, DOSBox-X, 86Box 중 없는 도구만 온라인으로 받습니다. **나중에**를 선택했다면 **옵션**에서 설치할 수 있습니다. CLI와 데스크톱 앱은 설치한 도구를 공유합니다.
+**실행 환경 설치** 창에서 **설치**를 누르면 7-Zip, DOSBox-X, 86Box 중 없는 도구만 온라인으로 받습니다. **나중에**를 선택했다면 **옵션**에서 설치할 수 있습니다.
 
 기존 p7zip도 인식합니다. 없으면 [7-Zip](https://github.com/ip7z/7zip/releases/tag/26.06)의 `7zz`를 설치합니다. DOSBox-X는 [macOS 공식 빌드](https://github.com/joncampbell123/dosbox-x/releases/tag/dosbox-x-v2026.12.01) 또는 [Linux용 pkgforge-dev AppImage](https://github.com/pkgforge-dev/DOSBox-X-AppImage/releases)를 사용합니다. 설치 파일의 SHA-256을 확인한 뒤 `~/.doogie-cli/executers/`에 저장합니다.
 
@@ -72,35 +86,6 @@ tar.gz를 사용하려면 GTK 3, WebKitGTK 4.1, glibc 2.36 이상, xdg-utils, ta
 - **공통설정**은 `~/.doogie-cli/common.conf`, **특화설정**은 게임별 `edit.conf`에 저장됩니다. 메뉴가 별도 설정 파일을 지정하면 그 파일에 없는 항목만 공통설정에서 가져옵니다.
 - Windows 95·98은 공용 이미지를 준비한 다음 `9xboot` 설정에 지정된 디스크가 있으면 그 디스크를 부팅 원본으로 선택합니다.
 - 원본 디스크를 보존하고 게임별 작업 복사본에 설정과 세이브를 저장합니다. DOSBox-X와 86Box에서 같은 게임을 실행하면 D 드라이브 복사본을 공유합니다. 백업할 때는 게임 폴더 안의 `86Box/`도 함께 보관하세요.
-
-<a id="cli"></a>
-## CLI 설치
-
-<img width="1739" height="814" alt="CLI 게임 목록" src="docs/screenshots/cli.png" />
-
-### Homebrew
-
-```sh
-brew tap gcjjyy/doogie
-brew install doogie-cli
-doogie --setup
-doogie
-```
-
-기존 사용자는 `brew update && brew upgrade doogie-cli`로 업데이트합니다.
-
-### CLI 직접 다운로드
-
-| 운영체제 | ARM64 | x64 |
-|---|---|---|
-| macOS | [Apple Silicon](https://github.com/gcjjyy/doogie-mac/releases/download/v1.4.0/doogie-cli-macos-arm64.tar.gz) | [Intel](https://github.com/gcjjyy/doogie-mac/releases/download/v1.4.0/doogie-cli-macos-x64.tar.gz) |
-| Linux | [ARM64](https://github.com/gcjjyy/doogie-mac/releases/download/v1.4.0/doogie-cli-linux-arm64.tar.gz) | [x64](https://github.com/gcjjyy/doogie-mac/releases/download/v1.4.0/doogie-cli-linux-x64.tar.gz) |
-
-압축을 풀고 해당 실행 파일을 실행하세요. 첫 실행에서 설치를 선택하거나 실행 파일 이름 뒤에 `--setup`을 붙이면 됩니다. Linux에서는 tar, xz, CA 인증서가 필요합니다. 모든 배포 파일의 해시는 [SHA256SUMS](https://github.com/gcjjyy/doogie-mac/releases/download/v1.4.0/SHA256SUMS)에서 확인할 수 있습니다.
-
-### 바로 실행
-
-`doogie "/Run:Demo" /Select:1.2`는 폴더명이 Demo인 게임의 첫 번째 메뉴에서 두 번째 항목을 실행합니다. `doogie /Runrandom`은 무작위로 게임을 선택합니다.
 
 ## 게임 호환성
 
