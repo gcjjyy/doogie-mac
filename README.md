@@ -6,21 +6,21 @@
 
 DOS와 Windows 3.1·95·98 게임을 DOSBox-X와 86Box로 실행합니다. 기존 게임 목록과 설정은 그대로 사용할 수 있습니다.
 
-**[v1.5.1 다운로드](https://github.com/gcjjyy/doogie-mac/releases/tag/v1.5.1)** · [데스크톱 앱 설치](#desktop) · [Modern 화면](#modern)
+**[v1.5.2 다운로드](https://github.com/gcjjyy/doogie-mac/releases/tag/v1.5.2)** · [데스크톱 앱 설치](#desktop) · [Modern 화면](#modern)
 
-[![macOS용 v1.5.1 첫 화면에서 게임 23개를 16×16 아이콘으로 보여 주는 기본 목록](docs/screenshots/library-default.png)](docs/screenshots/library-default.png)
+[![macOS용 v1.5.2 첫 화면에서 게임 23개를 16×16 아이콘으로 보여 주는 기본 목록](docs/screenshots/library-default.png)](docs/screenshots/library-default.png)
 
 <a id="desktop"></a>
 ## 데스크톱 앱 설치
 
-| 운영체제 | 프로세서 | v1.5.1 다운로드 |
+| 운영체제 | 프로세서 | v1.5.2 다운로드 |
 |---|---|---|
-| macOS | Apple Silicon (M 시리즈) | [ZIP](https://github.com/gcjjyy/doogie-mac/releases/download/v1.5.1/doogie-desktop-macos-arm64.zip) |
-| macOS | Intel | [ZIP](https://github.com/gcjjyy/doogie-mac/releases/download/v1.5.1/doogie-desktop-macos-x64.zip) |
-| Linux | x64 (amd64) | [DEB](https://github.com/gcjjyy/doogie-mac/releases/download/v1.5.1/doogie-desktop-linux-x64.deb) · [tar.gz](https://github.com/gcjjyy/doogie-mac/releases/download/v1.5.1/doogie-desktop-linux-x64.tar.gz) |
-| Linux | ARM64 (aarch64) | [DEB](https://github.com/gcjjyy/doogie-mac/releases/download/v1.5.1/doogie-desktop-linux-arm64.deb) · [tar.gz](https://github.com/gcjjyy/doogie-mac/releases/download/v1.5.1/doogie-desktop-linux-arm64.tar.gz) |
+| macOS | Apple Silicon (M 시리즈) | [ZIP](https://github.com/gcjjyy/doogie-mac/releases/download/v1.5.2/doogie-desktop-macos-arm64.zip) |
+| macOS | Intel | [ZIP](https://github.com/gcjjyy/doogie-mac/releases/download/v1.5.2/doogie-desktop-macos-x64.zip) |
+| Linux | x64 (amd64) | [DEB](https://github.com/gcjjyy/doogie-mac/releases/download/v1.5.2/doogie-desktop-linux-x64.deb) · [tar.gz](https://github.com/gcjjyy/doogie-mac/releases/download/v1.5.2/doogie-desktop-linux-x64.tar.gz) |
+| Linux | ARM64 (aarch64) | [DEB](https://github.com/gcjjyy/doogie-mac/releases/download/v1.5.2/doogie-desktop-linux-arm64.deb) · [tar.gz](https://github.com/gcjjyy/doogie-mac/releases/download/v1.5.2/doogie-desktop-linux-arm64.tar.gz) |
 
-[SHA256SUMS](https://github.com/gcjjyy/doogie-mac/releases/download/v1.5.1/SHA256SUMS)로 다운로드한 파일을 확인할 수 있습니다.
+[SHA256SUMS](https://github.com/gcjjyy/doogie-mac/releases/download/v1.5.2/SHA256SUMS)로 다운로드한 파일을 확인할 수 있습니다.
 
 ### macOS
 
@@ -89,7 +89,7 @@ Classic과 Modern 모두 16×16 목록으로 시작하며 마지막 보기를 �
 |---|---|
 | [![템페스트가 선택된 썸네일 보기](docs/screenshots/thumbs.png)](docs/screenshots/thumbs.png) | [![템페스트의 PCem, 도스박스, 에디터 실행 메뉴](docs/screenshots/launch.png)](docs/screenshots/launch.png) |
 
-위 화면은 macOS용 v1.5.1 앱에서 촬영했습니다. 게임은 별도로 추가합니다. Windows 3.1·95·98 실행 환경은 게임을 실행할 때 **설치하고 실행**을 누르면 내려받습니다.
+위 화면은 macOS용 v1.5.2 앱에서 촬영했습니다. 게임은 별도로 추가합니다. Windows 3.1·95·98 실행 환경은 게임을 실행할 때 **설치하고 실행**을 누르면 내려받습니다.
 
 게임 실행 시 DOS 유틸리티와 Windows 환경, 86Box 기기 설정의 버전을 확인합니다. 업데이트가 있으면 설치 창에 버전이 표시됩니다. 이전 파일은 `~/.doogie-cli/executers/.backups/` 또는 `~/.doogie-cli/util/.backups/`에 보관합니다. 오프라인에서는 설치된 파일을 사용합니다. `DOOGIE_NO_UPDATE=1`로 실행하면 버전 확인을 건너뜁니다.
 
