@@ -4,21 +4,21 @@
 > **이 프로젝트는 오리지널 두기런처 및 원작자와 아무런 관계가 없는 독립적인 비공식 프로젝트입니다.**
 > macOS와 Linux용 데스크톱 앱과 CLI를 제공합니다. Windows용 원본은 [두기런처 공식 배포 글](https://nemo838.tistory.com/6567)에서 확인하세요.
 
-DOS와 Windows 95·98 게임을 DOSBox-X와 86Box로 실행합니다. 데스크톱 앱과 CLI가 같은 게임 목록과 설정을 사용하므로, 기존 CLI 사용자는 앱을 열어 설치한 게임을 바로 선택할 수 있습니다.
+DOS와 Windows 3.1·95·98 게임을 DOSBox-X와 86Box로 실행합니다. 데스크톱 앱과 CLI가 같은 게임 목록과 설정을 사용하므로, 기존 CLI 사용자는 앱을 열어 설치한 게임을 바로 선택할 수 있습니다.
 
-**[v1.3.0 다운로드](https://github.com/gcjjyy/doogie-mac/releases/tag/v1.3.0)** · [데스크톱 앱 설치](#desktop) · [CLI 설치](#cli)
+**[v1.4.0 다운로드](https://github.com/gcjjyy/doogie-mac/releases/tag/v1.4.0)** · [데스크톱 앱 설치](#desktop) · [CLI 설치](#cli)
 
-![macOS용 v1.3.0 첫 화면에서 게임 23개를 16×16 아이콘으로 보여 주는 기본 목록](docs/screenshots/library-default.png)
+![macOS용 v1.4.0 첫 화면에서 게임 23개를 16×16 아이콘으로 보여 주는 기본 목록](docs/screenshots/library-default.png)
 
 <a id="desktop"></a>
 ## 데스크톱 앱 설치
 
-| 운영체제 | 프로세서 | v1.3.0 다운로드 |
+| 운영체제 | 프로세서 | v1.4.0 다운로드 |
 |---|---|---|
-| macOS | Apple Silicon (M 시리즈) | [ZIP](https://github.com/gcjjyy/doogie-mac/releases/download/v1.3.0/doogie-desktop-macos-arm64.zip) |
-| macOS | Intel | [ZIP](https://github.com/gcjjyy/doogie-mac/releases/download/v1.3.0/doogie-desktop-macos-x64.zip) |
-| Linux | x64 (amd64) | [DEB](https://github.com/gcjjyy/doogie-mac/releases/download/v1.3.0/doogie-desktop-linux-x64.deb) · [tar.gz](https://github.com/gcjjyy/doogie-mac/releases/download/v1.3.0/doogie-desktop-linux-x64.tar.gz) |
-| Linux | ARM64 (aarch64) | [DEB](https://github.com/gcjjyy/doogie-mac/releases/download/v1.3.0/doogie-desktop-linux-arm64.deb) · [tar.gz](https://github.com/gcjjyy/doogie-mac/releases/download/v1.3.0/doogie-desktop-linux-arm64.tar.gz) |
+| macOS | Apple Silicon (M 시리즈) | [ZIP](https://github.com/gcjjyy/doogie-mac/releases/download/v1.4.0/doogie-desktop-macos-arm64.zip) |
+| macOS | Intel | [ZIP](https://github.com/gcjjyy/doogie-mac/releases/download/v1.4.0/doogie-desktop-macos-x64.zip) |
+| Linux | x64 (amd64) | [DEB](https://github.com/gcjjyy/doogie-mac/releases/download/v1.4.0/doogie-desktop-linux-x64.deb) · [tar.gz](https://github.com/gcjjyy/doogie-mac/releases/download/v1.4.0/doogie-desktop-linux-x64.tar.gz) |
+| Linux | ARM64 (aarch64) | [DEB](https://github.com/gcjjyy/doogie-mac/releases/download/v1.4.0/doogie-desktop-linux-arm64.deb) · [tar.gz](https://github.com/gcjjyy/doogie-mac/releases/download/v1.4.0/doogie-desktop-linux-arm64.tar.gz) |
 
 **macOS**에서 ZIP을 풀고 `Doogie Launcher.app`을 응용 프로그램 폴더로 옮깁니다.
 
@@ -54,7 +54,9 @@ tar.gz를 사용하려면 GTK 3, WebKitGTK 4.1, glibc 2.36 이상, xdg-utils, ta
 |---|---|
 | [![템페스트가 선택된 썸네일 보기](docs/screenshots/thumbs.png)](docs/screenshots/thumbs.png) | [![템페스트의 PCem, 도스박스, 에디터 실행 메뉴](docs/screenshots/launch.png)](docs/screenshots/launch.png) |
 
-위 화면은 macOS용 v1.3.0 앱에서 촬영했습니다. 화면에 보이는 게임과 Windows 디스크 이미지는 배포 파일에 포함되지 않습니다.
+위 화면은 macOS용 v1.4.0 앱에서 촬영했습니다. 게임은 별도로 추가합니다. Windows 3.1·95·98 실행 환경은 게임을 실행할 때 **설치하고 실행**을 누르면 내려받습니다.
+
+게임 실행 시 DOS 유틸리티와 Windows 환경, 86Box 기기 설정의 버전을 확인합니다. 업데이트가 있으면 설치 창에 버전이 표시됩니다. 이전 파일은 `~/.doogie-cli/executers/.backups/` 또는 `~/.doogie-cli/util/.backups/`에 보관합니다. 오프라인에서는 설치된 파일을 사용합니다. `DOOGIE_NO_UPDATE=1`로 실행하면 버전 확인을 건너뜁니다.
 
 ### 기존 게임 찾기와 관리
 
@@ -68,7 +70,8 @@ tar.gz를 사용하려면 GTK 3, WebKitGTK 4.1, glibc 2.36 이상, xdg-utils, ta
 
 - **정보**에서 스크린샷과 매뉴얼을 열고, **명령**에서 실행 명령을 편집합니다. 게임별 파일을 수정하면 원본을 `~/.doogie-cli/backups/<게임 코드>/`에 보관합니다.
 - **공통설정**은 `~/.doogie-cli/common.conf`, **특화설정**은 게임별 `edit.conf`에 저장됩니다. 메뉴가 별도 설정 파일을 지정하면 그 파일에 없는 항목만 공통설정에서 가져옵니다.
-- Windows 95·98은 선택한 설정의 `9xboot`에 지정된 게임 폴더 안의 이미지를 사용합니다. 지정이 없으면 실행기의 Windows 버전과 언어에 맞는 공용 이미지를 사용합니다.
+- Windows 95·98은 공용 이미지를 준비한 다음 `9xboot` 설정에 지정된 디스크가 있으면 그 디스크를 부팅 원본으로 선택합니다.
+- 원본 디스크를 보존하고 게임별 작업 복사본에 설정과 세이브를 저장합니다. DOSBox-X와 86Box에서 같은 게임을 실행하면 D 드라이브 복사본을 공유합니다. 백업할 때는 게임 폴더 안의 `86Box/`도 함께 보관하세요.
 
 <a id="cli"></a>
 ## CLI 설치
@@ -90,10 +93,10 @@ doogie
 
 | 운영체제 | ARM64 | x64 |
 |---|---|---|
-| macOS | [Apple Silicon](https://github.com/gcjjyy/doogie-mac/releases/download/v1.3.0/doogie-cli-macos-arm64.tar.gz) | [Intel](https://github.com/gcjjyy/doogie-mac/releases/download/v1.3.0/doogie-cli-macos-x64.tar.gz) |
-| Linux | [ARM64](https://github.com/gcjjyy/doogie-mac/releases/download/v1.3.0/doogie-cli-linux-arm64.tar.gz) | [x64](https://github.com/gcjjyy/doogie-mac/releases/download/v1.3.0/doogie-cli-linux-x64.tar.gz) |
+| macOS | [Apple Silicon](https://github.com/gcjjyy/doogie-mac/releases/download/v1.4.0/doogie-cli-macos-arm64.tar.gz) | [Intel](https://github.com/gcjjyy/doogie-mac/releases/download/v1.4.0/doogie-cli-macos-x64.tar.gz) |
+| Linux | [ARM64](https://github.com/gcjjyy/doogie-mac/releases/download/v1.4.0/doogie-cli-linux-arm64.tar.gz) | [x64](https://github.com/gcjjyy/doogie-mac/releases/download/v1.4.0/doogie-cli-linux-x64.tar.gz) |
 
-압축을 풀고 해당 실행 파일을 실행하세요. 첫 실행에서 설치를 선택하거나 실행 파일 이름 뒤에 `--setup`을 붙이면 됩니다. Linux에서는 tar, xz, CA 인증서가 필요합니다. 모든 배포 파일의 해시는 [SHA256SUMS](https://github.com/gcjjyy/doogie-mac/releases/download/v1.3.0/SHA256SUMS)에서 확인할 수 있습니다.
+압축을 풀고 해당 실행 파일을 실행하세요. 첫 실행에서 설치를 선택하거나 실행 파일 이름 뒤에 `--setup`을 붙이면 됩니다. Linux에서는 tar, xz, CA 인증서가 필요합니다. 모든 배포 파일의 해시는 [SHA256SUMS](https://github.com/gcjjyy/doogie-mac/releases/download/v1.4.0/SHA256SUMS)에서 확인할 수 있습니다.
 
 ### 바로 실행
 
@@ -106,10 +109,10 @@ doogie
 | 유형 | 지원 | 비고 |
 |------|------|------|
 | DOS 게임 | ✅ | DOSBox-X |
-| Windows 3.1 한글·영문 | 메뉴와 명령 생성 확인 | 별도 W31KR 또는 W31EN 환경 필요. 실제 부팅 미검증 |
+| Windows 3.1 | 게임별 확인 | 한국어·영어 환경 자동 설치 |
 | Windows 95·98 DOSBox판 | ✅ | DOSBox-X와 해당 언어의 Windows 이미지 |
 | Windows 95·98 86Box판 | 게임별 확인 | 86Box용 한글·영문·일문 부팅 이미지 |
-| Windows 95·98 PCem판 | 게임별 확인 | 86Box용 Windows에 기존 게임 디스크를 연결 |
+| Windows 95·98 PCem판 | 게임별 확인 | 86Box 이미지 또는 원본 슬롯 이미지 선택 |
 
 ### 86Box와 PCem 게임
 
@@ -117,5 +120,4 @@ doogie
 
 - 86Box가 필요한 게임을 실행할 때 설치본이 없으면 [공식 배포본](https://github.com/86Box/86Box/releases/tag/v6.0)을 검증해 `~/.doogie-cli/executers/86Box/`에 설치합니다. 실행 파일을 직접 선택하려면 `DOOGIE_86BOX_BIN`을 지정하세요.
 - 처음 필요한 Windows 이미지와 두기의 기기 설정·ROM은 게임 실행 시 한 번에 다운로드할 수 있습니다. 이미 준비한 ROM을 쓰려면 `DOOGIE_86BOX_ROMS`에 `machines`와 `video`가 들어 있는 디렉터리를 지정하세요.
-- 최초 실행 시 원본 디스크를 복제합니다. 이후 게임과 DOSBox-X 에디터는 `games/<게임 코드>/86Box/disks/`의 같은 복사본을 사용합니다. 게임을 옮기거나 삭제하기 전에는 Windows 설정과 세이브를 포함한 `86Box/` 폴더 전체를 백업하세요.
-- 구형 PCem의 장치 설정은 두기 86Box의 Win9X 기본 구성으로 대체합니다. Windows 2000·XP나 별도의 PCem 전용 장치가 필요한 게임은 지원 범위에서 제외됩니다.
+- 구형 PCem 게임은 **86Box 이미지**를 권장합니다. **PCem 원본 이미지**를 선택하면 슬롯별 디스크와 장치 설정을 사용하며, Windows에서 새 하드웨어 설치를 요청할 수 있습니다. 두 방식은 게임 디스크를 공유합니다. Windows 2000·XP나 별도의 PCem 전용 장치가 필요한 게임은 지원 범위에서 제외됩니다.
