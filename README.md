@@ -4,23 +4,23 @@
 > **개인적 사용을 위해 만든 비공식 빌드입니다. 오리지널 두기런처 및 원작자와는 아무런 관계가 없습니다.**
 > macOS와 Linux용 데스크톱 앱을 제공합니다. Windows용 원본은 [두기런처 공식 배포 글](https://nemo838.tistory.com/6567)에서 확인하세요.
 
-DOS와 Windows 3.1·95·98 게임을 DOSBox-X와 86Box로 실행합니다. 기존 게임 목록과 설정은 그대로 사용할 수 있습니다.
+DOS와 Windows 3.1·95·98 게임은 DOSBox-X와 86Box로, 콘솔과 PC-98 게임은 RetroArch로 실행합니다. 기존 게임 목록과 설정은 그대로 사용할 수 있습니다.
 
-**[v1.5.2 다운로드](https://github.com/gcjjyy/doogie-mac/releases/tag/v1.5.2)** · [데스크톱 앱 설치](#desktop) · [Modern 화면](#modern)
+**[v1.6.0 다운로드](https://github.com/gcjjyy/doogie-mac/releases/tag/v1.6.0)** · [데스크톱 앱 설치](#desktop) · [Modern 화면](#modern)
 
-[![macOS용 v1.5.2 첫 화면에서 게임 23개를 16×16 아이콘으로 보여 주는 기본 목록](docs/screenshots/library-default.png)](docs/screenshots/library-default.png)
+[![macOS용 v1.6.0 첫 화면에서 게임 23개를 16×16 아이콘으로 보여 주는 기본 목록](docs/screenshots/library-default.png)](docs/screenshots/library-default.png)
 
 <a id="desktop"></a>
 ## 데스크톱 앱 설치
 
-| 운영체제 | 프로세서 | v1.5.2 다운로드 |
+| 운영체제 | 프로세서 | v1.6.0 다운로드 |
 |---|---|---|
-| macOS | Apple Silicon (M 시리즈) | [ZIP](https://github.com/gcjjyy/doogie-mac/releases/download/v1.5.2/doogie-desktop-macos-arm64.zip) |
-| macOS | Intel | [ZIP](https://github.com/gcjjyy/doogie-mac/releases/download/v1.5.2/doogie-desktop-macos-x64.zip) |
-| Linux | x64 (amd64) | [DEB](https://github.com/gcjjyy/doogie-mac/releases/download/v1.5.2/doogie-desktop-linux-x64.deb) · [tar.gz](https://github.com/gcjjyy/doogie-mac/releases/download/v1.5.2/doogie-desktop-linux-x64.tar.gz) |
-| Linux | ARM64 (aarch64) | [DEB](https://github.com/gcjjyy/doogie-mac/releases/download/v1.5.2/doogie-desktop-linux-arm64.deb) · [tar.gz](https://github.com/gcjjyy/doogie-mac/releases/download/v1.5.2/doogie-desktop-linux-arm64.tar.gz) |
+| macOS | Apple Silicon (M 시리즈) | [ZIP](https://github.com/gcjjyy/doogie-mac/releases/download/v1.6.0/doogie-desktop-macos-arm64.zip) |
+| macOS | Intel | [ZIP](https://github.com/gcjjyy/doogie-mac/releases/download/v1.6.0/doogie-desktop-macos-x64.zip) |
+| Linux | x64 (amd64) | [DEB](https://github.com/gcjjyy/doogie-mac/releases/download/v1.6.0/doogie-desktop-linux-x64.deb) · [tar.gz](https://github.com/gcjjyy/doogie-mac/releases/download/v1.6.0/doogie-desktop-linux-x64.tar.gz) |
+| Linux | ARM64 (aarch64) | [DEB](https://github.com/gcjjyy/doogie-mac/releases/download/v1.6.0/doogie-desktop-linux-arm64.deb) · [tar.gz](https://github.com/gcjjyy/doogie-mac/releases/download/v1.6.0/doogie-desktop-linux-arm64.tar.gz) |
 
-[SHA256SUMS](https://github.com/gcjjyy/doogie-mac/releases/download/v1.5.2/SHA256SUMS)로 다운로드한 파일을 확인할 수 있습니다.
+[SHA256SUMS](https://github.com/gcjjyy/doogie-mac/releases/download/v1.6.0/SHA256SUMS)로 다운로드한 파일을 확인할 수 있습니다.
 
 ### macOS
 
@@ -50,11 +50,11 @@ sudo apt install ./doogie-desktop-linux-x64.deb
 sudo apt install ./doogie-desktop-linux-arm64.deb
 ```
 
-tar.gz를 사용하려면 GTK 3, WebKitGTK 4.1, glibc 2.36 이상, xdg-utils, tar, xz, CA 인증서를 준비하세요. 압축을 푼 폴더에서 `./doogie-launcher`를 실행하고 `doogie-engine`을 같은 폴더에 두세요.
+tar.gz를 사용하려면 GTK 3, WebKitGTK 4.1, glibc 2.36 이상, xdg-utils, procps(`ps`), tar, xz, CA 인증서를 준비하세요. 압축을 푼 폴더에서 `./doogie-launcher`를 실행하고 `doogie-engine`을 같은 폴더에 두세요.
 
 ### 처음 실행할 때
 
-**실행 환경 설치** 창에서 **설치**를 누르면 7-Zip, DOSBox-X, 86Box 중 없는 도구만 온라인으로 받습니다. **나중에**를 선택했다면 **옵션**에서 설치할 수 있습니다.
+**실행 환경 설치** 창에서 **설치**를 누르면 7-Zip, DOSBox-X, 86Box 중 없는 도구만 온라인으로 받습니다. **나중에**를 선택했다면 **옵션**에서 설치할 수 있습니다. 옵션에서는 Windows 실행 환경까지 구성요소를 골라 미리 받거나 새 버전으로 바꿀 수도 있습니다.
 
 기존 p7zip도 인식합니다. 없으면 [7-Zip](https://github.com/ip7z/7zip/releases/tag/26.06)의 `7zz`를 설치합니다. DOSBox-X는 [macOS 공식 빌드](https://github.com/joncampbell123/dosbox-x/releases/tag/dosbox-x-v2026.12.01) 또는 [Linux용 pkgforge-dev AppImage](https://github.com/pkgforge-dev/DOSBox-X-AppImage/releases)를 사용합니다. 설치 파일의 SHA-256을 확인한 뒤 `~/.doogie-cli/executers/`에 저장합니다.
 
@@ -71,7 +71,7 @@ macOS에서는 **Doogie Launcher → Settings…**(`⌘,`), Linux에서는 **Doo
 
 [![Modern Dark에서 본 같은 게임 목록과 상세 패널](docs/screenshots/modern-dark.png)](docs/screenshots/modern-dark.png)
 
-Classic과 Modern 모두 16×16 목록으로 시작하며 마지막 보기를 공유합니다. Modern에서 목록 오른쪽 위의 격자 버튼을 누르면 게임 스크린샷을 선반으로 볼 수 있습니다.
+Classic과 Modern 모두 16×16 목록으로 시작하며 마지막 보기를 공유합니다. Modern에서는 목록 오른쪽 위의 버튼으로 목록, 아이콘, 선반, 스냅샷 보기를 바꿉니다. 그 옆의 화살표를 누르면 아이콘 크기와 목록에 표시할 열을 고를 수 있습니다.
 
 왼쪽 분류 패널과 오른쪽 상세 패널의 경계선을 드래그해 너비를 조절하세요. 경계선을 더블클릭하면 기본 너비로 돌아갑니다.
 
@@ -81,32 +81,34 @@ Classic과 Modern 모두 16×16 목록으로 시작하며 마지막 보기를 �
 
 ## 게임을 찾아 실행하기
 
-1. **게임 추가**에서 두기의 고전게임 게시물 주소를 입력하거나 로컬 게임 폴더를 선택합니다. 게임 폴더 또는 `.7z`, `.7z.001`, `.7z.0001` 파일을 창에 끌어놓아도 됩니다. 로컬 게임은 라이브러리에 복사합니다.
-2. **F3**으로 제목이나 한글 초성을 검색합니다. 왼쪽에서 장르, 실행기, 개발사 등으로 범위를 좁히고 상단의 보기 버튼으로 목록과 썸네일을 전환할 수 있습니다.
-3. **더블클릭 또는 Enter**로 실행합니다. 게임에 여러 실행 방법이 있으면 실행할 항목을 선택합니다.
+1. **게임 추가**에서 두기의 고전게임 게시물 주소를 입력하거나 로컬 게임 폴더와 압축 파일을 선택합니다. 여러 게시물에 나뉜 게임은 주소를 `;`로 이어 적습니다. 게임 폴더 또는 `.7z`, `.7z.001`, `.7z.0001` 파일을 창에 끌어놓아도 됩니다. 로컬 게임은 라이브러리에 복사합니다.
+2. **F3**으로 제목이나 한글 초성을 검색합니다. 왼쪽에서 장르, 실행기, 개발사 등으로 범위를 좁히고 보기 버튼으로 목록과 썸네일을 전환할 수 있습니다.
+3. **더블클릭 또는 Enter**로 실행합니다. 게임에 여러 실행 방법이 있으면 실행할 항목을 선택합니다. 도스 게임이 끝나면 도스 화면이 남습니다. **Ctrl+F9**로 창을 닫으세요.
 
 | 썸네일에서 게임 선택 | 게임별 실행 메뉴 |
 |---|---|
 | [![템페스트가 선택된 썸네일 보기](docs/screenshots/thumbs.png)](docs/screenshots/thumbs.png) | [![템페스트의 PCem, 도스박스, 에디터 실행 메뉴](docs/screenshots/launch.png)](docs/screenshots/launch.png) |
 
-위 화면은 macOS용 v1.5.2 앱에서 촬영했습니다. 게임은 별도로 추가합니다. Windows 3.1·95·98 실행 환경은 게임을 실행할 때 **설치하고 실행**을 누르면 내려받습니다.
+위 화면은 macOS용 v1.6.0 앱에서 촬영했습니다. 게임은 별도로 추가합니다. Windows 3.1·95·98 실행 환경은 게임을 실행할 때 **설치하고 실행**을 누르면 내려받습니다.
 
-게임 실행 시 DOS 유틸리티와 Windows 환경, 86Box 기기 설정의 버전을 확인합니다. 업데이트가 있으면 설치 창에 버전이 표시됩니다. 이전 파일은 `~/.doogie-cli/executers/.backups/` 또는 `~/.doogie-cli/util/.backups/`에 보관합니다. 오프라인에서는 설치된 파일을 사용합니다. `DOOGIE_NO_UPDATE=1`로 실행하면 버전 확인을 건너뜁니다.
+게임 실행 시 DOS 유틸리티와 Windows 환경, 86Box 기기 설정의 버전을 확인합니다. 새 버전이 있으면 받을지 묻고, 받지 않고 그대로 실행할 수도 있습니다. 확인할 대상과 묻지 않고 받을지는 환경설정에서 정합니다. 이전 파일은 `~/.doogie-cli/executers/.backups/` 또는 `~/.doogie-cli/util/.backups/`에 보관합니다. 오프라인에서는 설치된 파일을 사용합니다. `DOOGIE_NO_UPDATE=1`로 실행하면 버전 확인을 건너뜁니다.
 
 ### 기존 게임 찾기와 관리
 
-- **F7**에서 게임 폴더들이 들어 있는 상위 경로를 추가하고 **다시 탐색**을 누르세요. 예를 들어 `/Volumes/Games/Demo/Game`에 게임이 있다면 `/Volumes/Games`를 선택합니다. 경로를 여러 개 등록하면 게임 추가 창에서 저장 위치를 고를 수 있습니다.
+- **F7**의 **경로 설정**에서 게임 폴더들이 들어 있는 상위 경로를 추가하고 **확인**을 누르세요. 예를 들어 `/Volumes/Games/Demo/Game`에 게임이 있다면 `/Volumes/Games`를 선택합니다. 경로를 여러 개 등록하면 게임 추가 창에서 저장 위치를 고를 수 있습니다. 기본 게임 경로도 다른 폴더로 바꾸거나 목록에서 뺄 수 있습니다.
 - **Ctrl+F5**로 폴더와 목록을 대조합니다. 같은 폴더명이 여러 경로에 있으면 중복 항목을 알려줍니다. **F9**는 선택한 게임만 갱신합니다.
-- **Shift**로 범위를, **⌘ 또는 Ctrl**로 여러 게임을 선택하세요. 우클릭하면 즐겨찾기 분류, 이동, 압축과 복원, CD 연결 설정을 사용할 수 있습니다. 특화설정에서 변경한 항목만 여러 게임에 적용할 수도 있습니다.
-- **보관용 압축**은 게임 파일을 `Store.7z`로 저장하고 다음 실행 때 복원합니다. **Delete**는 게임 폴더를 등록 경로의 숨은 폴더 `.DoogieTrash`로 옮깁니다. 복구하려면 원래 위치로 옮기고 폴더명 끝의 UUID를 제거한 뒤 다시 탐색하세요.
+- 추가한 경로에 윈도우 두기런처의 게임 폴더가 있으면 **옮기고 등록**으로 이 앱의 배치로 바꿀 수 있습니다. 바꾼 게임은 윈도우 두기런처에서 열리지 않습니다.
+- **Shift**로 범위를, **⌘ 또는 Ctrl**로 여러 게임을 선택하세요. 우클릭하면 즐겨찾기 분류, 이동, 압축과 복원, 배포용 압축, 다른 게임의 설정 가져오기를 사용할 수 있습니다. 특화설정에서 변경한 항목만 여러 게임에 적용할 수도 있습니다.
+- **보관용 압축**은 CD 이미지와 세이브가 든 디스크까지 함께 압축하고 다음 실행 때 풉니다. **Delete**는 게임 폴더를 휴지통으로 보냅니다. 휴지통이 없는 디스크에서는 완전히 삭제할지 묻습니다.
+- v1.5.2까지 삭제한 게임은 게임 경로의 숨은 폴더에 남아 있습니다. **폴더 다시 탐색**을 하면 되살리거나 휴지통으로 보낼 수 있습니다.
 - 다운로드를 취소한 뒤 같은 주소를 입력하면 서버가 이어받기를 지원하고 파일의 동일성을 확인할 수 있을 때 중단한 부분부터 받습니다.
 
 ### 설정과 세이브
 
-- **정보**에서 스크린샷과 매뉴얼을 열고, **명령**에서 실행 명령을 편집합니다. 게임별 파일을 수정하면 원본을 `~/.doogie-cli/backups/<게임 코드>/`에 보관합니다.
+- **정보**에서 스크린샷과 매뉴얼을 열고, **명령**에서 실행 명령을 편집합니다. DOSBox-X 게임에서 **F12+P**로 찍은 화면도 스크린샷에 나옵니다. 게임별 파일을 수정하면 원본을 `~/.doogie-cli/backups/<게임 코드>/`에 보관합니다.
 - **공통설정**은 `~/.doogie-cli/common.conf`, **특화설정**은 게임별 `edit.conf`에 저장됩니다. 메뉴가 별도 설정 파일을 지정하면 그 파일에 없는 항목만 공통설정에서 가져옵니다.
 - Windows 95·98은 공용 이미지를 준비한 다음 `9xboot` 설정에 지정된 디스크가 있으면 그 디스크를 부팅 원본으로 선택합니다.
-- 원본 디스크를 보존하고 게임별 작업 복사본에 설정과 세이브를 저장합니다. DOSBox-X와 86Box에서 같은 게임을 실행하면 D 드라이브 복사본을 공유합니다. 백업할 때는 게임 폴더 안의 `86Box/`도 함께 보관하세요.
+- 원본 디스크를 보존하고 게임별 작업 복사본에 설정과 세이브를 저장합니다. DOSBox-X와 86Box에서 같은 게임을 실행하면 D 드라이브 복사본을 공유합니다. 백업할 때는 게임 폴더를 통째로 보관하세요.
 
 ## 게임 호환성
 
@@ -119,6 +121,8 @@ Classic과 Modern 모두 16×16 목록으로 시작하며 마지막 보기를 �
 | Windows 95·98 DOSBox판 | ✅ | DOSBox-X와 해당 언어의 Windows 이미지 |
 | Windows 95·98 86Box판 | 게임별 확인 | 86Box용 한글·영문·일문 부팅 이미지 |
 | Windows 95·98 PCem판 | 게임별 확인 | 86Box 이미지 또는 원본 슬롯 이미지 선택 |
+| Windows 2000·XP 86Box판 | 게임별 확인 | 86Box용 한글 부팅 이미지 |
+| 콘솔·PC-98·PC-88 | 게임별 확인 | RetroArch (슈퍼 패미컴, 게임보이, 메가 드라이브 등) |
 
 ### 86Box와 PCem 게임
 
@@ -126,4 +130,11 @@ Classic과 Modern 모두 16×16 목록으로 시작하며 마지막 보기를 �
 
 - 86Box가 필요한 게임을 실행할 때 설치본이 없으면 [공식 배포본](https://github.com/86Box/86Box/releases/tag/v6.0)을 검증해 `~/.doogie-cli/executers/86Box/`에 설치합니다. 실행 파일을 직접 선택하려면 `DOOGIE_86BOX_BIN`을 지정하세요.
 - 처음 필요한 Windows 이미지와 두기의 기기 설정·ROM은 게임 실행 시 한 번에 다운로드할 수 있습니다. 이미 준비한 ROM을 쓰려면 `DOOGIE_86BOX_ROMS`에 `machines`와 `video`가 들어 있는 디렉터리를 지정하세요.
-- 구형 PCem 게임은 **86Box 이미지**를 권장합니다. **PCem 원본 이미지**를 선택하면 슬롯별 디스크와 장치 설정을 사용하며, Windows에서 새 하드웨어 설치를 요청할 수 있습니다. 두 방식은 게임 디스크를 공유합니다. Windows 2000·XP나 별도의 PCem 전용 장치가 필요한 게임은 지원 범위에서 제외됩니다.
+- 구형 PCem 게임은 **86Box 이미지**를 권장합니다. **PCem 원본 이미지**를 선택하면 슬롯별 디스크와 장치 설정을 사용하며, Windows에서 새 하드웨어 설치를 요청할 수 있습니다. 두 방식은 게임 디스크를 공유합니다. 별도의 PCem 전용 장치가 필요한 게임은 지원 범위에서 제외됩니다.
+
+### 콘솔·PC-98·PC-88 게임
+
+콘솔이나 PC-98, PC-88 에뮬레이터를 쓰도록 만든 패키지는 RetroArch로 실행합니다.
+
+- 게임을 실행할 때 RetroArch와 코어, 글꼴과 BIOS 가운데 없는 것만 받습니다. Linux ARM64에서는 배포판이나 [Flathub](https://flathub.org/apps/org.libretro.RetroArch)의 RetroArch를 먼저 설치하세요. 실행 파일을 직접 선택하려면 `DOOGIE_RETROARCH_BIN`을 지정하세요.
+- 세이브와 상태 저장은 게임 폴더의 `RetroArch/`에 있습니다.
