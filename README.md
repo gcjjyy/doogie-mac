@@ -6,21 +6,21 @@
 
 DOS와 Windows 3.1·95·98 게임은 DOSBox-X와 86Box로, 콘솔과 PC-98 게임은 RetroArch로 실행합니다. 기존 게임 목록과 설정은 그대로 사용할 수 있습니다.
 
-**[v1.6.0 다운로드](https://github.com/gcjjyy/doogie-mac/releases/tag/v1.6.0)** · [데스크톱 앱 설치](#desktop) · [Modern 화면](#modern)
+**[v1.6.1 다운로드](https://github.com/gcjjyy/doogie-mac/releases/tag/v1.6.1)** · [데스크톱 앱 설치](#desktop) · [Modern 화면](#modern)
 
 [![macOS용 v1.6.0 첫 화면에서 게임 23개를 16×16 아이콘으로 보여 주는 기본 목록](docs/screenshots/library-default.png)](docs/screenshots/library-default.png)
 
 <a id="desktop"></a>
 ## 데스크톱 앱 설치
 
-| 운영체제 | 프로세서 | v1.6.0 다운로드 |
+| 운영체제 | 프로세서 | v1.6.1 다운로드 |
 |---|---|---|
-| macOS | Apple Silicon (M 시리즈) | [ZIP](https://github.com/gcjjyy/doogie-mac/releases/download/v1.6.0/doogie-desktop-macos-arm64.zip) |
-| macOS | Intel | [ZIP](https://github.com/gcjjyy/doogie-mac/releases/download/v1.6.0/doogie-desktop-macos-x64.zip) |
-| Linux | x64 (amd64) | [DEB](https://github.com/gcjjyy/doogie-mac/releases/download/v1.6.0/doogie-desktop-linux-x64.deb) · [tar.gz](https://github.com/gcjjyy/doogie-mac/releases/download/v1.6.0/doogie-desktop-linux-x64.tar.gz) |
-| Linux | ARM64 (aarch64) | [DEB](https://github.com/gcjjyy/doogie-mac/releases/download/v1.6.0/doogie-desktop-linux-arm64.deb) · [tar.gz](https://github.com/gcjjyy/doogie-mac/releases/download/v1.6.0/doogie-desktop-linux-arm64.tar.gz) |
+| macOS | Apple Silicon (M 시리즈) | [ZIP](https://github.com/gcjjyy/doogie-mac/releases/download/v1.6.1/doogie-desktop-macos-arm64.zip) |
+| macOS | Intel | [ZIP](https://github.com/gcjjyy/doogie-mac/releases/download/v1.6.1/doogie-desktop-macos-x64.zip) |
+| Linux | x64 (amd64) | [DEB](https://github.com/gcjjyy/doogie-mac/releases/download/v1.6.1/doogie-desktop-linux-x64.deb) · [tar.gz](https://github.com/gcjjyy/doogie-mac/releases/download/v1.6.1/doogie-desktop-linux-x64.tar.gz) |
+| Linux | ARM64 (aarch64) | [DEB](https://github.com/gcjjyy/doogie-mac/releases/download/v1.6.1/doogie-desktop-linux-arm64.deb) · [tar.gz](https://github.com/gcjjyy/doogie-mac/releases/download/v1.6.1/doogie-desktop-linux-arm64.tar.gz) |
 
-[SHA256SUMS](https://github.com/gcjjyy/doogie-mac/releases/download/v1.6.0/SHA256SUMS)로 다운로드한 파일을 확인할 수 있습니다.
+[SHA256SUMS](https://github.com/gcjjyy/doogie-mac/releases/download/v1.6.1/SHA256SUMS)로 다운로드한 파일을 확인할 수 있습니다.
 
 ### macOS
 
@@ -56,7 +56,7 @@ tar.gz를 사용하려면 GTK 3, WebKitGTK 4.1, glibc 2.36 이상, xdg-utils, pr
 
 **실행 환경 설치** 창에서 **설치**를 누르면 7-Zip, DOSBox-X, 86Box 중 없는 도구만 온라인으로 받습니다. **나중에**를 선택했다면 **옵션**에서 설치할 수 있습니다. 옵션에서는 Windows 실행 환경까지 구성요소를 골라 미리 받거나 새 버전으로 바꿀 수도 있습니다.
 
-기존 p7zip도 인식합니다. 없으면 [7-Zip](https://github.com/ip7z/7zip/releases/tag/26.06)의 `7zz`를 설치합니다. DOSBox-X는 [macOS 공식 빌드](https://github.com/joncampbell123/dosbox-x/releases/tag/dosbox-x-v2026.12.01) 또는 [Linux용 pkgforge-dev AppImage](https://github.com/pkgforge-dev/DOSBox-X-AppImage/releases)를 사용합니다. 설치 파일의 SHA-256을 확인한 뒤 `~/.doogie-cli/executers/`에 저장합니다.
+기존 p7zip도 인식합니다. 없으면 [7-Zip](https://github.com/ip7z/7zip/releases/tag/26.06)의 `7zz`를 설치합니다. DOSBox-X는 [macOS 공식 빌드](https://github.com/joncampbell123/dosbox-x/releases/tag/dosbox-x-v2026.12.01) 또는 [Linux용 pkgforge-dev AppImage](https://github.com/pkgforge-dev/DOSBox-X-AppImage/releases)를 사용합니다. 설치 파일의 SHA-256을 확인한 뒤 `~/.doogie-cli/executers/`에 저장합니다. 컴퓨터에 따로 설치한 DOSBox-X나 86Box가 이보다 오래됐으면 게임을 실행할 때 새 버전을 받을지 묻습니다.
 
 <a id="modern"></a>
 ## Modern 화면
