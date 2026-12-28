@@ -6,21 +6,21 @@
 
 맥(Mac)과 Linux에서 두기의 고전게임을 실행하는 데스크톱 앱입니다. DOS와 Windows 3.1·95·98 게임은 DOSBox-X와 86Box로, 콘솔과 PC-98 게임은 RetroArch로 실행합니다. 기존 게임 목록과 설정은 그대로 사용할 수 있습니다.
 
-**[v1.8.2 다운로드](https://github.com/gcjjyy/doogie-mac/releases/tag/v1.8.2)** · [데스크톱 앱 설치](#desktop) · [Modern 화면](#modern)
+**[v1.8.3 다운로드](https://github.com/gcjjyy/doogie-mac/releases/tag/v1.8.3)** · [데스크톱 앱 설치](#desktop) · [Modern 화면](#modern)
 
 [![macOS용 v1.6.0 첫 화면에서 게임 23개를 16×16 아이콘으로 보여 주는 기본 목록](docs/screenshots/library-default.png)](docs/screenshots/library-default.png)
 
 <a id="desktop"></a>
 ## 데스크톱 앱 설치
 
-| 운영체제 | 프로세서 | v1.8.2 다운로드 |
+| 운영체제 | 프로세서 | v1.8.3 다운로드 |
 |---|---|---|
-| macOS | Apple Silicon (M 시리즈) | [ZIP](https://github.com/gcjjyy/doogie-mac/releases/download/v1.8.2/doogie-desktop-macos-arm64.zip) |
-| macOS | Intel | [ZIP](https://github.com/gcjjyy/doogie-mac/releases/download/v1.8.2/doogie-desktop-macos-x64.zip) |
-| Linux | x64 (amd64) | [DEB](https://github.com/gcjjyy/doogie-mac/releases/download/v1.8.2/doogie-desktop-linux-x64.deb) · [tar.gz](https://github.com/gcjjyy/doogie-mac/releases/download/v1.8.2/doogie-desktop-linux-x64.tar.gz) |
-| Linux | ARM64 (aarch64) | [DEB](https://github.com/gcjjyy/doogie-mac/releases/download/v1.8.2/doogie-desktop-linux-arm64.deb) · [tar.gz](https://github.com/gcjjyy/doogie-mac/releases/download/v1.8.2/doogie-desktop-linux-arm64.tar.gz) |
+| macOS | Apple Silicon (M 시리즈) | [ZIP](https://github.com/gcjjyy/doogie-mac/releases/download/v1.8.3/doogie-desktop-macos-arm64.zip) |
+| macOS | Intel | [ZIP](https://github.com/gcjjyy/doogie-mac/releases/download/v1.8.3/doogie-desktop-macos-x64.zip) |
+| Linux | x64 (amd64) | [DEB](https://github.com/gcjjyy/doogie-mac/releases/download/v1.8.3/doogie-desktop-linux-x64.deb) · [tar.gz](https://github.com/gcjjyy/doogie-mac/releases/download/v1.8.3/doogie-desktop-linux-x64.tar.gz) |
+| Linux | ARM64 (aarch64) | [DEB](https://github.com/gcjjyy/doogie-mac/releases/download/v1.8.3/doogie-desktop-linux-arm64.deb) · [tar.gz](https://github.com/gcjjyy/doogie-mac/releases/download/v1.8.3/doogie-desktop-linux-arm64.tar.gz) |
 
-[SHA256SUMS](https://github.com/gcjjyy/doogie-mac/releases/download/v1.8.2/SHA256SUMS)로 다운로드한 파일을 확인할 수 있습니다.
+[SHA256SUMS](https://github.com/gcjjyy/doogie-mac/releases/download/v1.8.3/SHA256SUMS)로 다운로드한 파일을 확인할 수 있습니다.
 
 ### macOS
 
@@ -109,6 +109,7 @@ Classic과 Modern 모두 16×16 목록으로 시작하며 마지막 보기를 �
 - 추가한 경로에 윈도우 두기런처의 게임 폴더가 있으면 **옮기고 등록**으로 이 앱의 배치로 바꿀 수 있습니다. 바꾼 게임은 윈도우 두기런처에서 열리지 않습니다.
 - **Shift**로 범위를, **⌘ 또는 Ctrl**로 여러 게임을 선택하세요. 우클릭하면 즐겨찾기 분류, 이동, 압축과 복원, 배포용 압축, 다른 게임의 설정 가져오기를 사용할 수 있습니다. 특화설정에서 변경한 항목만 여러 게임에 적용할 수도 있습니다.
 - **보관용 압축**은 CD 이미지와 세이브가 든 디스크까지 함께 압축하고 다음 실행 때 풉니다. 같은 경로에 내용이 다른 파일이 있으면 바깥 파일을 사용하고 압축 속 파일은 `~/.doogie-cli/backups/<게임 코드>/`에 남깁니다. 파일과 폴더 이름이 겹치면 압축을 유지합니다. 안내에 나온 항목의 이름을 바꾼 뒤 다시 풀어 주세요.
+- 구버전에서 본편·설정·매뉴얼이 별도 압축 파일로 남아 있다면 **Ctrl+F5**로 목록을 갱신하고 게임을 우클릭해 압축을 해제하세요. 직접 수정한 설정과 매뉴얼을 유지하고, 내용이 다른 압축 속 파일은 백업합니다. 압축이 손상됐다면 원본을 유지하므로 문제가 생긴 파일을 교체한 뒤 다시 시도할 수 있습니다.
 - **Delete**는 게임 폴더를 휴지통으로 보냅니다. 안에 다른 게임이 있으면 그 게임을 별도 경로로 먼저 옮기세요. 휴지통이 없는 디스크에서는 완전히 삭제할지 묻습니다.
 - v1.5.2까지 삭제한 게임은 게임 경로의 숨은 폴더에 남아 있습니다. **폴더 다시 탐색**을 하면 되살리거나 휴지통으로 보낼 수 있습니다.
 - 다운로드를 취소한 뒤 같은 주소를 입력하면 서버가 이어받기를 지원하고 파일의 동일성을 확인할 수 있을 때 중단한 부분부터 받습니다.
