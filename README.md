@@ -1,26 +1,26 @@
-# 두기의 고전게임 런처 · 개인적 사용을 위한 비공식 macOS·Linux 빌드
+# 맥용 두기런처 (doogie-mac) · macOS·Linux 비공식 고전게임 런처
 
 > [!IMPORTANT]
 > **개인적 사용을 위해 만든 비공식 빌드입니다. 오리지널 두기런처 및 원작자와는 아무런 관계가 없습니다.**
-> macOS와 Linux용 데스크톱 앱을 제공합니다. Windows용 원본은 [두기런처 공식 배포 글](https://nemo838.tistory.com/6567)에서 확인하세요.
+> Windows용 원본은 [두기런처 공식 배포 글](https://nemo838.tistory.com/6567)에서 확인하세요.
 
-DOS와 Windows 3.1·95·98 게임은 DOSBox-X와 86Box로, 콘솔과 PC-98 게임은 RetroArch로 실행합니다. 기존 게임 목록과 설정은 그대로 사용할 수 있습니다.
+맥(Mac)과 Linux에서 두기의 고전게임을 실행하는 데스크톱 앱입니다. DOS와 Windows 3.1·95·98 게임은 DOSBox-X와 86Box로, 콘솔과 PC-98 게임은 RetroArch로 실행합니다. 기존 게임 목록과 설정은 그대로 사용할 수 있습니다.
 
-**[v1.7.0 다운로드](https://github.com/gcjjyy/doogie-mac/releases/tag/v1.7.0)** · [데스크톱 앱 설치](#desktop) · [Modern 화면](#modern)
+**[v1.8.0 다운로드](https://github.com/gcjjyy/doogie-mac/releases/tag/v1.8.0)** · [데스크톱 앱 설치](#desktop) · [Modern 화면](#modern)
 
 [![macOS용 v1.6.0 첫 화면에서 게임 23개를 16×16 아이콘으로 보여 주는 기본 목록](docs/screenshots/library-default.png)](docs/screenshots/library-default.png)
 
 <a id="desktop"></a>
 ## 데스크톱 앱 설치
 
-| 운영체제 | 프로세서 | v1.7.0 다운로드 |
+| 운영체제 | 프로세서 | v1.8.0 다운로드 |
 |---|---|---|
-| macOS | Apple Silicon (M 시리즈) | [ZIP](https://github.com/gcjjyy/doogie-mac/releases/download/v1.7.0/doogie-desktop-macos-arm64.zip) |
-| macOS | Intel | [ZIP](https://github.com/gcjjyy/doogie-mac/releases/download/v1.7.0/doogie-desktop-macos-x64.zip) |
-| Linux | x64 (amd64) | [DEB](https://github.com/gcjjyy/doogie-mac/releases/download/v1.7.0/doogie-desktop-linux-x64.deb) · [tar.gz](https://github.com/gcjjyy/doogie-mac/releases/download/v1.7.0/doogie-desktop-linux-x64.tar.gz) |
-| Linux | ARM64 (aarch64) | [DEB](https://github.com/gcjjyy/doogie-mac/releases/download/v1.7.0/doogie-desktop-linux-arm64.deb) · [tar.gz](https://github.com/gcjjyy/doogie-mac/releases/download/v1.7.0/doogie-desktop-linux-arm64.tar.gz) |
+| macOS | Apple Silicon (M 시리즈) | [ZIP](https://github.com/gcjjyy/doogie-mac/releases/download/v1.8.0/doogie-desktop-macos-arm64.zip) |
+| macOS | Intel | [ZIP](https://github.com/gcjjyy/doogie-mac/releases/download/v1.8.0/doogie-desktop-macos-x64.zip) |
+| Linux | x64 (amd64) | [DEB](https://github.com/gcjjyy/doogie-mac/releases/download/v1.8.0/doogie-desktop-linux-x64.deb) · [tar.gz](https://github.com/gcjjyy/doogie-mac/releases/download/v1.8.0/doogie-desktop-linux-x64.tar.gz) |
+| Linux | ARM64 (aarch64) | [DEB](https://github.com/gcjjyy/doogie-mac/releases/download/v1.8.0/doogie-desktop-linux-arm64.deb) · [tar.gz](https://github.com/gcjjyy/doogie-mac/releases/download/v1.8.0/doogie-desktop-linux-arm64.tar.gz) |
 
-[SHA256SUMS](https://github.com/gcjjyy/doogie-mac/releases/download/v1.7.0/SHA256SUMS)로 다운로드한 파일을 확인할 수 있습니다.
+[SHA256SUMS](https://github.com/gcjjyy/doogie-mac/releases/download/v1.8.0/SHA256SUMS)로 다운로드한 파일을 확인할 수 있습니다.
 
 ### macOS
 
@@ -54,7 +54,7 @@ tar.gz를 사용하려면 GTK 3, WebKitGTK 4.1, glibc 2.36 이상, xdg-utils, pr
 
 ### 처음 실행할 때
 
-Classic과 Modern 모두 도구 모음의 **언어 전환** 버튼으로 한국어와 영어를 바꿀 수 있습니다. 영어로 바꾸면 영문 제목이 있는 게임은 그 제목으로 표시됩니다.
+Classic과 Modern 모두 도구 모음의 **언어 전환** 버튼으로 한국어와 영어를 바꿀 수 있습니다. 영어로 바꾸면 영문 제목이 있는 게임은 그 제목으로 표시됩니다. **F1** 또는 **도움말**을 누르면 사용 팁을 넘겨 보거나 시스템 정보를 복사할 수 있습니다.
 
 **실행 환경 설치** 창에서 **설치**를 누르면 7-Zip, DOSBox-X, 86Box 중 없는 도구만 온라인으로 받습니다. **나중에**를 선택했다면 **옵션**에서 설치할 수 있습니다. 옵션에서는 Windows 실행 환경까지 구성요소를 골라 미리 받거나 새 버전으로 바꿀 수도 있습니다.
 
@@ -98,13 +98,13 @@ Classic과 Modern 모두 16×16 목록으로 시작하며 마지막 보기를 �
 ### 게임 업데이트와 복구
 
 - **옵션**에서 **업데이트된 게임 검색**을 누르세요. Classic에서는 **옵션 → 설정**에 있습니다. 게시물 주소가 남아 있는 게임의 현재 버전과 새 버전을 비교한 뒤 원하는 게임을 골라 **선택 설치**를 누릅니다. 새 버전은 별도 폴더에 설치하고 이전 게임과 세이브는 그대로 둡니다.
-- 설정만 바꾸려면 게임을 우클릭하고 **설정 다운받기**를 선택하세요. 게시물 주소를 입력하고 **설정 확인**을 누르면 바꿀 설정 파일을 고를 수 있습니다. **설정 교체**를 누르면 기존 설정과 실행 명령을 백업하고 세이브, 즐겨찾기, CD 이미지와 매뉴얼은 유지합니다.
-- 첫 실행이나 **압축 해제 [실행용]** 중에 다운로드한 압축 파일이 손상된 것으로 확인되면 원본과 대조해 손상된 구간의 분할 파일만 다시 받습니다. 원본을 확인할 수 없거나 직접 보관용으로 압축한 게임은 자동 복구하지 않습니다.
+- 설정만 바꾸려면 게임을 우클릭하고 **설정 다운받기**를 선택하세요. 게시물 주소를 입력하고 **설정 확인**을 누르면 바꿀 설정 파일을 고를 수 있습니다. **설정 교체**를 누르면 기존 설정과 실행 명령을 백업하고 세이브, 즐겨찾기, CD 이미지와 매뉴얼은 유지합니다. 본편과 설정이 다른 게시물에 있는데 이전 버전에서 주소가 하나만 남았다면, 두 주소를 `;`로 이어서 입력하세요. 다음 업데이트부터 두 게시물을 함께 확인합니다.
+- 첫 실행이나 **압축 해제 [실행용]** 중에 다운로드한 압축 파일이 손상된 것으로 확인되면 원본과 대조해 손상된 구간의 분할 파일만 다시 받습니다. 복구한 뒤에도 손상된 압축 원본은 `~/.doogie-cli/backups/`에 남깁니다. 내려받은 원본과 관련이 없는 보관 파일이나 앱에서 다시 압축한 게임은 자동 복구하지 않습니다.
 
 ### 기존 게임 찾기와 관리
 
 - **F7**의 **경로 설정**에서 게임 폴더들이 들어 있는 상위 경로를 추가하고 **확인**을 누르세요. 예를 들어 `/Volumes/Games/Demo/Game`에 게임이 있다면 `/Volumes/Games`를 선택합니다. 경로를 여러 개 등록하면 게임 추가 창에서 저장 위치를 고를 수 있습니다. 기본 게임 경로도 다른 폴더로 바꾸거나 목록에서 뺄 수 있습니다.
-- **Ctrl+F5**로 폴더와 목록을 대조합니다. 같은 폴더명이 여러 경로에 있으면 중복 항목을 알려줍니다. **F9**는 선택한 게임만 갱신합니다.
+- **Ctrl+F5**로 폴더와 목록을 대조합니다. 경로가 다르면 이름이 같은 폴더도 각각 등록됩니다. `/Run:폴더명`으로 실행할 때 이름이 겹치면 경로를 고를 수 있습니다. **F9**는 선택한 게임만 갱신합니다.
 - 추가한 경로에 윈도우 두기런처의 게임 폴더가 있으면 **옮기고 등록**으로 이 앱의 배치로 바꿀 수 있습니다. 바꾼 게임은 윈도우 두기런처에서 열리지 않습니다.
 - **Shift**로 범위를, **⌘ 또는 Ctrl**로 여러 게임을 선택하세요. 우클릭하면 즐겨찾기 분류, 이동, 압축과 복원, 배포용 압축, 다른 게임의 설정 가져오기를 사용할 수 있습니다. 특화설정에서 변경한 항목만 여러 게임에 적용할 수도 있습니다.
 - **보관용 압축**은 CD 이미지와 세이브가 든 디스크까지 함께 압축하고 다음 실행 때 풉니다. **Delete**는 게임 폴더를 휴지통으로 보냅니다. 휴지통이 없는 디스크에서는 완전히 삭제할지 묻습니다.
@@ -116,7 +116,9 @@ Classic과 Modern 모두 16×16 목록으로 시작하며 마지막 보기를 �
 - **정보**에서 스크린샷과 매뉴얼을 열고, **명령**에서 실행 명령을 편집합니다. DOSBox-X 게임에서 **F12+P**로 찍은 화면도 스크린샷에 나옵니다. 게임별 파일을 수정하면 원본을 `~/.doogie-cli/backups/<게임 코드>/`에 보관합니다.
 - 게임보다 먼저 실행할 DOS 프로그램이 있으면 **명령**에서 해당 줄을 우클릭하세요. **DOSBox에서 실행**은 다음 명령을 바로 진행하고, **DOSBox에서 실행 후 종료 대기**는 프로그램이 끝난 뒤 다음 명령을 실행합니다.
 - **공통설정**은 `~/.doogie-cli/common.conf`, **특화설정**은 게임별 `edit.conf`에 저장됩니다. 메뉴가 별도 설정 파일을 지정하면 그 파일에 없는 항목만 공통설정에서 가져옵니다.
-- Windows용 두기런처의 설정 1,227개를 읽고 저장합니다. 이 앱에서 적용되지 않는 항목은 설명에 표시됩니다. **확대**를 누르면 적용 버전과 기능 설명을 함께 볼 수 있습니다.
+- Windows용 두기런처의 설정 1,227개를 읽고 저장합니다. 현재 실행 환경에서 적용되지 않는 항목은 설명에 표시됩니다. **확대**를 누르면 적용 버전과 기능 설명을 함께 볼 수 있습니다.
+- Classic과 Modern에서 **공통설정**의 파일 열기 버튼으로 Windows의 구형·신형 `Default.conf`를 가져올 수 있습니다. Windows용으로 내보낼 때는 **다른 이름으로 저장**에서 파일명을 `Default.conf`로 지정하세요.
+- **옵션**에서 실행 중인 게임 창의 좌표를 읽거나 직접 입력한 뒤 **게임 창 이동**을 누르세요. Classic에서는 **옵션 → 설정 → 설정된 좌표로 이동**을 사용합니다. 방향 버튼을 누르면 한 칸씩 이동합니다. macOS에서는 **시스템 설정 → 개인정보 보호 및 보안 → 손쉬운 사용**에서 Doogie Launcher를 허용해야 합니다. Linux에서는 X11에서만 다른 창을 이동할 수 있습니다.
 - MIDI에 사용할 사운드폰트는 `~/.doogie-cli/SoundFont/`에 `.sf2` 또는 `.sf3` 파일을 넣고 설정 목록에서 선택하세요.
 - DOS 게임에서 실물 CD를 쓰려면 **특화설정**의 CD 연결 방식에서 **실제 드라이브를 마운트**(Modern은 **실물 CD 연결 (DOS)**)를 선택하고 CD가 마운트된 폴더를 지정하세요. 같은 디스크의 오디오 트랙을 찾을 수 없으면 데이터 파일만 사용합니다.
 - Windows 95·98은 공용 이미지를 준비한 다음 `9xboot` 설정에 지정된 디스크가 있으면 그 디스크를 부팅 원본으로 선택합니다.
