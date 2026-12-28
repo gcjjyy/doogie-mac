@@ -6,21 +6,21 @@
 
 맥(Mac)과 Linux에서 두기의 고전게임을 실행하는 데스크톱 앱입니다. DOS와 Windows 3.1·95·98 게임은 DOSBox-X와 86Box로, 콘솔과 PC-98 게임은 RetroArch로 실행합니다. 기존 게임 목록과 설정은 그대로 사용할 수 있습니다.
 
-**[v1.8.0 다운로드](https://github.com/gcjjyy/doogie-mac/releases/tag/v1.8.0)** · [데스크톱 앱 설치](#desktop) · [Modern 화면](#modern)
+**[v1.8.1 다운로드](https://github.com/gcjjyy/doogie-mac/releases/tag/v1.8.1)** · [데스크톱 앱 설치](#desktop) · [Modern 화면](#modern)
 
 [![macOS용 v1.6.0 첫 화면에서 게임 23개를 16×16 아이콘으로 보여 주는 기본 목록](docs/screenshots/library-default.png)](docs/screenshots/library-default.png)
 
 <a id="desktop"></a>
 ## 데스크톱 앱 설치
 
-| 운영체제 | 프로세서 | v1.8.0 다운로드 |
+| 운영체제 | 프로세서 | v1.8.1 다운로드 |
 |---|---|---|
-| macOS | Apple Silicon (M 시리즈) | [ZIP](https://github.com/gcjjyy/doogie-mac/releases/download/v1.8.0/doogie-desktop-macos-arm64.zip) |
-| macOS | Intel | [ZIP](https://github.com/gcjjyy/doogie-mac/releases/download/v1.8.0/doogie-desktop-macos-x64.zip) |
-| Linux | x64 (amd64) | [DEB](https://github.com/gcjjyy/doogie-mac/releases/download/v1.8.0/doogie-desktop-linux-x64.deb) · [tar.gz](https://github.com/gcjjyy/doogie-mac/releases/download/v1.8.0/doogie-desktop-linux-x64.tar.gz) |
-| Linux | ARM64 (aarch64) | [DEB](https://github.com/gcjjyy/doogie-mac/releases/download/v1.8.0/doogie-desktop-linux-arm64.deb) · [tar.gz](https://github.com/gcjjyy/doogie-mac/releases/download/v1.8.0/doogie-desktop-linux-arm64.tar.gz) |
+| macOS | Apple Silicon (M 시리즈) | [ZIP](https://github.com/gcjjyy/doogie-mac/releases/download/v1.8.1/doogie-desktop-macos-arm64.zip) |
+| macOS | Intel | [ZIP](https://github.com/gcjjyy/doogie-mac/releases/download/v1.8.1/doogie-desktop-macos-x64.zip) |
+| Linux | x64 (amd64) | [DEB](https://github.com/gcjjyy/doogie-mac/releases/download/v1.8.1/doogie-desktop-linux-x64.deb) · [tar.gz](https://github.com/gcjjyy/doogie-mac/releases/download/v1.8.1/doogie-desktop-linux-x64.tar.gz) |
+| Linux | ARM64 (aarch64) | [DEB](https://github.com/gcjjyy/doogie-mac/releases/download/v1.8.1/doogie-desktop-linux-arm64.deb) · [tar.gz](https://github.com/gcjjyy/doogie-mac/releases/download/v1.8.1/doogie-desktop-linux-arm64.tar.gz) |
 
-[SHA256SUMS](https://github.com/gcjjyy/doogie-mac/releases/download/v1.8.0/SHA256SUMS)로 다운로드한 파일을 확인할 수 있습니다.
+[SHA256SUMS](https://github.com/gcjjyy/doogie-mac/releases/download/v1.8.1/SHA256SUMS)로 다운로드한 파일을 확인할 수 있습니다.
 
 ### macOS
 
@@ -99,15 +99,17 @@ Classic과 Modern 모두 16×16 목록으로 시작하며 마지막 보기를 �
 
 - **옵션**에서 **업데이트된 게임 검색**을 누르세요. Classic에서는 **옵션 → 설정**에 있습니다. 게시물 주소가 남아 있는 게임의 현재 버전과 새 버전을 비교한 뒤 원하는 게임을 골라 **선택 설치**를 누릅니다. 새 버전은 별도 폴더에 설치하고 이전 게임과 세이브는 그대로 둡니다.
 - 설정만 바꾸려면 게임을 우클릭하고 **설정 다운받기**를 선택하세요. 게시물 주소를 입력하고 **설정 확인**을 누르면 바꿀 설정 파일을 고를 수 있습니다. **설정 교체**를 누르면 기존 설정과 실행 명령을 백업하고 세이브, 즐겨찾기, CD 이미지와 매뉴얼은 유지합니다. 본편과 설정이 다른 게시물에 있는데 이전 버전에서 주소가 하나만 남았다면, 두 주소를 `;`로 이어서 입력하세요. 다음 업데이트부터 두 게시물을 함께 확인합니다.
+- 설정 압축 파일을 게임 위에 끌어놓아도 세이브와 즐겨찾기, 본편 출처를 유지합니다. 새 설정에 실행 명령이 없으면 기존 명령을 사용합니다.
 - 첫 실행이나 **압축 해제 [실행용]** 중에 다운로드한 압축 파일이 손상된 것으로 확인되면 원본과 대조해 손상된 구간의 분할 파일만 다시 받습니다. 복구한 뒤에도 손상된 압축 원본은 `~/.doogie-cli/backups/`에 남깁니다. 내려받은 원본과 관련이 없는 보관 파일이나 앱에서 다시 압축한 게임은 자동 복구하지 않습니다.
 
 ### 기존 게임 찾기와 관리
 
 - **F7**의 **경로 설정**에서 게임 폴더들이 들어 있는 상위 경로를 추가하고 **확인**을 누르세요. 예를 들어 `/Volumes/Games/Demo/Game`에 게임이 있다면 `/Volumes/Games`를 선택합니다. 경로를 여러 개 등록하면 게임 추가 창에서 저장 위치를 고를 수 있습니다. 기본 게임 경로도 다른 폴더로 바꾸거나 목록에서 뺄 수 있습니다.
-- **Ctrl+F5**로 폴더와 목록을 대조합니다. 경로가 다르면 이름이 같은 폴더도 각각 등록됩니다. `/Run:폴더명`으로 실행할 때 이름이 겹치면 경로를 고를 수 있습니다. **F9**는 선택한 게임만 갱신합니다.
+- **Ctrl+F5**로 폴더와 목록을 대조합니다. 서로 겹치지 않는 경로에 있는 동명 게임은 따로 등록합니다. 제목과 폴더명까지 같으면 배포용 압축을 저장하는 폴더에 번호를 붙여 구분합니다. `/Run:폴더명`으로 실행할 때 이름이 겹치면 경로를 고를 수 있습니다. **F9**는 선택한 게임만 갱신합니다.
 - 추가한 경로에 윈도우 두기런처의 게임 폴더가 있으면 **옮기고 등록**으로 이 앱의 배치로 바꿀 수 있습니다. 바꾼 게임은 윈도우 두기런처에서 열리지 않습니다.
 - **Shift**로 범위를, **⌘ 또는 Ctrl**로 여러 게임을 선택하세요. 우클릭하면 즐겨찾기 분류, 이동, 압축과 복원, 배포용 압축, 다른 게임의 설정 가져오기를 사용할 수 있습니다. 특화설정에서 변경한 항목만 여러 게임에 적용할 수도 있습니다.
-- **보관용 압축**은 CD 이미지와 세이브가 든 디스크까지 함께 압축하고 다음 실행 때 풉니다. **Delete**는 게임 폴더를 휴지통으로 보냅니다. 휴지통이 없는 디스크에서는 완전히 삭제할지 묻습니다.
+- **보관용 압축**은 CD 이미지와 세이브가 든 디스크까지 함께 압축하고 다음 실행 때 풉니다. 같은 경로에 내용이 다른 파일이 있으면 바깥 파일을 사용하고 압축 속 파일은 `~/.doogie-cli/backups/<게임 코드>/`에 남깁니다. 파일과 폴더 이름이 겹치면 압축을 유지합니다. 안내에 나온 항목의 이름을 바꾼 뒤 다시 풀어 주세요.
+- **Delete**는 게임 폴더를 휴지통으로 보냅니다. 휴지통이 없는 디스크에서는 완전히 삭제할지 묻습니다.
 - v1.5.2까지 삭제한 게임은 게임 경로의 숨은 폴더에 남아 있습니다. **폴더 다시 탐색**을 하면 되살리거나 휴지통으로 보낼 수 있습니다.
 - 다운로드를 취소한 뒤 같은 주소를 입력하면 서버가 이어받기를 지원하고 파일의 동일성을 확인할 수 있을 때 중단한 부분부터 받습니다.
 
