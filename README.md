@@ -6,21 +6,21 @@
 
 맥(Mac)과 Linux에서 두기의 고전게임을 실행하는 데스크톱 앱입니다. DOS와 Windows 3.1·95·98 게임은 DOSBox-X와 86Box로, 콘솔과 PC-98 게임은 RetroArch로 실행합니다. 기존 게임 목록과 설정은 그대로 사용할 수 있습니다.
 
-**[v1.8.4 다운로드](https://github.com/gcjjyy/doogie-mac/releases/tag/v1.8.4)** · [데스크톱 앱 설치](#desktop) · [Modern 화면](#modern)
+**[v1.8.5 다운로드](https://github.com/gcjjyy/doogie-mac/releases/tag/v1.8.5)** · [데스크톱 앱 설치](#desktop) · [Modern 화면](#modern)
 
 [![macOS용 v1.6.0 첫 화면에서 게임 23개를 16×16 아이콘으로 보여 주는 기본 목록](docs/screenshots/library-default.png)](docs/screenshots/library-default.png)
 
 <a id="desktop"></a>
 ## 데스크톱 앱 설치
 
-| 운영체제 | 프로세서 | v1.8.4 다운로드 |
+| 운영체제 | 프로세서 | v1.8.5 다운로드 |
 |---|---|---|
-| macOS | Apple Silicon (M 시리즈) | [ZIP](https://github.com/gcjjyy/doogie-mac/releases/download/v1.8.4/doogie-desktop-macos-arm64.zip) |
-| macOS | Intel | [ZIP](https://github.com/gcjjyy/doogie-mac/releases/download/v1.8.4/doogie-desktop-macos-x64.zip) |
-| Linux | x64 (amd64) | [DEB](https://github.com/gcjjyy/doogie-mac/releases/download/v1.8.4/doogie-desktop-linux-x64.deb) · [tar.gz](https://github.com/gcjjyy/doogie-mac/releases/download/v1.8.4/doogie-desktop-linux-x64.tar.gz) |
-| Linux | ARM64 (aarch64) | [DEB](https://github.com/gcjjyy/doogie-mac/releases/download/v1.8.4/doogie-desktop-linux-arm64.deb) · [tar.gz](https://github.com/gcjjyy/doogie-mac/releases/download/v1.8.4/doogie-desktop-linux-arm64.tar.gz) |
+| macOS | Apple Silicon (M 시리즈) | [ZIP](https://github.com/gcjjyy/doogie-mac/releases/download/v1.8.5/doogie-desktop-macos-arm64.zip) |
+| macOS | Intel | [ZIP](https://github.com/gcjjyy/doogie-mac/releases/download/v1.8.5/doogie-desktop-macos-x64.zip) |
+| Linux | x64 (amd64) | [DEB](https://github.com/gcjjyy/doogie-mac/releases/download/v1.8.5/doogie-desktop-linux-x64.deb) · [tar.gz](https://github.com/gcjjyy/doogie-mac/releases/download/v1.8.5/doogie-desktop-linux-x64.tar.gz) |
+| Linux | ARM64 (aarch64) | [DEB](https://github.com/gcjjyy/doogie-mac/releases/download/v1.8.5/doogie-desktop-linux-arm64.deb) · [tar.gz](https://github.com/gcjjyy/doogie-mac/releases/download/v1.8.5/doogie-desktop-linux-arm64.tar.gz) |
 
-[SHA256SUMS](https://github.com/gcjjyy/doogie-mac/releases/download/v1.8.4/SHA256SUMS)로 다운로드한 파일을 확인할 수 있습니다.
+[SHA256SUMS](https://github.com/gcjjyy/doogie-mac/releases/download/v1.8.5/SHA256SUMS)로 다운로드한 파일을 확인할 수 있습니다.
 
 ### macOS
 
@@ -38,7 +38,7 @@ Homebrew가 신뢰 확인을 요청하면 `brew trust --cask gcjjyy/doogie/doogi
 
 ### Linux
 
-Linux에서는 DEB를 apt로 설치하면 시스템 의존성도 함께 설치됩니다. Debian 12 기반 환경에서 빌드했습니다. 한글이 표시되지 않으면 한글 글꼴을 설치하세요.
+Linux에서는 DEB를 apt로 설치하면 시스템 의존성도 함께 설치됩니다. x64용은 Nehalem·Sandy Bridge 세대처럼 AVX2가 없는 CPU를 위해 SSE4.2 기준으로 빌드합니다. Debian 12 기반 환경에서 빌드했습니다. 한글이 표시되지 않으면 한글 글꼴을 설치하세요.
 
 DEB 파일을 내려받은 폴더에서 다음 명령을 실행합니다. 설치 후 앱 메뉴에서 두기의 고전게임 런처를 열 수 있습니다.
 
