@@ -27,10 +27,18 @@
 Homebrew로 설치하면 Mac의 프로세서에 맞는 앱을 받습니다.
 
 ```sh
-brew install --cask gcjjyy/doogie/doogie-mac
+brew install --cask gcjjyy/tap/doogie-mac
 ```
 
-Homebrew가 신뢰 확인을 요청하면 `brew trust --cask gcjjyy/doogie/doogie-mac`을 실행한 뒤 설치 명령을 다시 실행하세요.
+Homebrew가 신뢰 확인을 요청하면 `brew trust --cask gcjjyy/tap/doogie-mac`을 실행한 뒤 설치 명령을 다시 실행하세요.
+
+기존 개별 탭에서 설치했다면 앱을 종료하고 아래 명령을 한 번 실행해 [통합 탭](https://github.com/gcjjyy/homebrew-tap)으로 옮기세요.
+
+```sh
+brew update
+brew tap gcjjyy/tap
+brew reinstall --cask gcjjyy/tap/doogie-mac
+```
 
 직접 설치하려면 ZIP을 풀고 `Doogie Launcher.app`을 응용 프로그램 폴더로 옮깁니다.
 
